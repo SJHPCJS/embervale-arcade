@@ -1,7 +1,11 @@
+[![make.fun](https://make.fun/badge/best-arcade-game-20261201-2000.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000)
+[![rank](https://make.fun/badge/best-arcade-game-20261201-2000/SJHPCJS/embervale-arcade/rank.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000)
+[![reward](https://make.fun/badge/best-arcade-game-20261201-2000/SJHPCJS/embervale-arcade/reward.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000)
+
 # Embervale Arcade
 
 A complete original arcade survival game for the make.fun bounty
-"Make the best arcade game" ($100, 50 places paid). It runs offline in a
+["Make the best arcade game"](https://make.fun/bounty/best-arcade-game-20261201-2000) ($100, 50 places paid). It runs offline in a
 desktop browser from static files — no network, no dependencies.
 
 ## How to play
